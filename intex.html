@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>Lesson 79: HTML5 Video and Audio</title>
+      
+    </head>
+    <body>
+        <h1>JavaScript Examples</h1>
+        <script>
+            var a= 8;
+            var b= 6;
+            var c= 5;
+            var d= null;
+            var e;
+            document.write("a & b are = " +(a==b));
+            document.write("<br>");
+            document.write("b & c are = " +(b==c));
+            document.write("<br>");
+            document.write("c & d are = " +d);
+            document.write("<br>");
+            document.write("d & e are = " +e);
+        </script>
+         <h2>JavaScript While Loop</h2>
+
+         <p id="number"></p>
+
+            <script>
+             var text = "";
+             var i = 0;
+             while (i < 10) {
+             text += "<br>The number is " + i;
+              i++;
+              }
+              document.getElementById("number").innerHTML = text;
+            </script>
+            <p>Click the button to get a time-based greeting:</p>
+
+            <button onclick="myFunction()">Try it</button>
+           <p id="hour"></p>
+           <p id="greet"></p>
+            <script>
+             function myFunction() {
+             var greeting;
+            var time = new Date().getHours();
+               if (time < 10) {
+            greeting = "Good morning";
+             }
+             else if (time < 20) {
+             greeting = "Good day";
+             }
+             else {
+             greeting = "Good evening";
+             }
+             document.getElementById("hour").innerHTML = "Current Hour is : " + time;
+             document.getElementById("greet").innerHTML = greeting;
+             }
+
+</script>
+    </body>
+</html>
